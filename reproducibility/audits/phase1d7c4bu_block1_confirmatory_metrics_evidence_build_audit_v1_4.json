@@ -1,0 +1,87 @@
+{
+  "artifact": "P-MVARS BU Block 1 confirmatory metrics and evidence v1.4",
+  "build_status": "PASS",
+  "build_timestamp_utc": "2026-07-29T21:12:55Z",
+  "checks": {
+    "atomic_publish": true,
+    "bash_syntax": true,
+    "calendar_mismatch_diagnostic": true,
+    "dual_metrics_preserved": true,
+    "event_day_mutation_rejection": true,
+    "event_day_not_derived": true,
+    "event_day_preserved": true,
+    "five_pass_preflight": true,
+    "frozen_bucket_positive_selftest": true,
+    "identity_audit_in_execute": true,
+    "identity_audit_in_preflight": true,
+    "identity_audit_published": true,
+    "identity_binding_one_to_one": true,
+    "identity_event_day_exact": true,
+    "identity_event_time_exact": true,
+    "identity_role_counts": true,
+    "joint_selection_firewall": true,
+    "phase_v1_4": true,
+    "prior_merge_suffix_firewall": true,
+    "prior_ranking_lineage_preserved": true,
+    "prior_round_trip_preserved": true,
+    "python_compile": true,
+    "ranking_event_day_exact_binding": true,
+    "registry_role_one_to_one": true,
+    "runner_no_exit": true,
+    "runner_no_set_e": true,
+    "runner_terminal_safe": true,
+    "source_event_time_parity": true,
+    "synthetic_self_test": true
+  },
+  "corrective_contract": {
+    "calendar_date_comparison": "DIAGNOSTIC_ONLY",
+    "event_day_rewritten": false,
+    "event_day_source": "FROZEN_ROLE_REGISTRY_BUCKET",
+    "event_day_timestamp_derivation": false,
+    "role_identity_event_day_parity": true,
+    "score_ranking_role_event_day_parity": true,
+    "source_event_time_role_time_parity": true
+  },
+  "failed": 0,
+  "passed": 29,
+  "preserved_contracts": {
+    "atomic_publish": true,
+    "dual_metric_implementation": true,
+    "exact_package_hashes": true,
+    "five_pass_real_preflight": true,
+    "identity_exact_parity": true,
+    "ranking_lineage_reconstruction": true,
+    "registry_role_exact_parity": true,
+    "score_round_trip_binding": true
+  },
+  "regression_suite": {
+    "calendar_date_mismatch_accepted_as_diagnostic": true,
+    "ranking_event_day_mismatch_rejected": true,
+    "role_identity_event_day_mutation_rejected": true,
+    "source_event_time_mutation_rejected": true
+  },
+  "root_cause": {
+    "bt_failure": false,
+    "cause": "v1.3 introduced a non-frozen assumption that event_day must equal the calendar date derived from event_time. The protocol treats event_day as an independently registered evaluation-day bucket and target_event_time as a separate identity and tie-break field.",
+    "data_corruption": false,
+    "metric_failure": false,
+    "package_failure": false,
+    "v1_3_failure": "TARGET_EVENT_TIME_DAY_CONTRACT_FAILURE"
+  },
+  "scientific_boundaries": {
+    "bootstrap_computed": false,
+    "holm_adjustment_computed": false,
+    "joint_score_used": false,
+    "p_values_computed": false,
+    "selection_score_used": false,
+    "winner_selected": false
+  },
+  "self_test_output": "BU Block 1 synthetic self-test: PASS\nRecall/MRR/micro-NDCG dual implementation parity: PASS\nEvent-day component accounting: PASS\nMatched-control inclusion semantics: PASS\n17-digit CSV round-trip semantic hash parity: PASS\nPublished ranking projection mismatch diagnosis: PASS\nInternal ranking lineage reconstruction hash parity: PASS\nRanking lineage tamper rejection: PASS\nExact target/control-role schema coalescing: PASS\nPopulation-role overlap resolution: PASS\nMerge suffix firewall: PASS\nSource user/time mismatch rejection: PASS\nFrozen event-day bucket independent of timestamp date: PASS\nRole/identity event-day exact parity and mutation rejection: PASS\nDefault-parser mismatch treated as diagnostic only: PASS\nScientific-boundary static firewall: PASS\nLive BT execution: NOT PERFORMED\nBootstrap / p-values / Holm: NOT COMPUTED\n",
+  "source_v1_3_sha256": "9c1f85620c768c5692910de78210298de7684e44be55e57d8c1f82c7c5b98b53",
+  "terminal_safety": {
+    "child_shell": true,
+    "direct_exit": false,
+    "return_based": true,
+    "set_e": false
+  }
+}

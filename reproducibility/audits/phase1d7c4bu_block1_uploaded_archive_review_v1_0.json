@@ -1,0 +1,214 @@
+{
+  "accounting": {
+    "capacity_rows": 24,
+    "control_evidence_rows": 120,
+    "control_users": 16,
+    "event_day_component_rows": 528,
+    "hard_targets": 20,
+    "method_metric_rows": 6,
+    "methods": [
+      "TB00",
+      "TB01",
+      "TB02",
+      "TB03",
+      "TB04",
+      "TB05"
+    ],
+    "moderate_targets": 20,
+    "source_comparison_item_clusters": 40,
+    "source_witness_pool_clusters": 40,
+    "stratified_rows": 12,
+    "target_event_days": 19,
+    "target_evidence_rows": 240,
+    "target_users": 24,
+    "unique_control_items": 20,
+    "unique_target_items": 40
+  },
+  "archive_member_count": 23,
+  "archive_root": "phase1d7c4bu_block1_registered_metrics_v1_0",
+  "archive_sha256": "c0941a628f6fe0732c8a23ce3bd7ee64860214ad47284144862277dde2015990",
+  "archive_sha256_exact": true,
+  "authorization_boundaries": {
+    "bu_block2_bootstrap_authorized": true,
+    "bu_block2_holm_authorized": true,
+    "bv_table_figure_materialization_authorized": false,
+    "global_superiority_claim_authorized": false,
+    "winner_selection_authorized": false
+  },
+  "decision": "READY_FOR_BU_BLOCK2_THREE_STEP_INFERENCE_FREEZE",
+  "descriptive_primary": {
+    "capacity": 5,
+    "comparator_method": "TB04",
+    "difference_tb00_minus_tb04": -0.125,
+    "inference_status": "PENDING_BLOCK2_IN_SOURCE_ARCHIVE",
+    "metric": "recall_at_5",
+    "reference_method": "TB00",
+    "tb00_recall_at_5": 0.525,
+    "tb04_recall_at_5": 0.65
+  },
+  "event_day_census": [
+    {
+      "event_day": "2026-05-21",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-05-22",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-05-23",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-05-25",
+      "target_count": 2,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-05-26",
+      "target_count": 3,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-05-27",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-05-28",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-05-29",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-05-31",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-06-01",
+      "target_count": 2,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-06-02",
+      "target_count": 1,
+      "user_count": 1
+    },
+    {
+      "event_day": "2026-06-03",
+      "target_count": 2,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-06-04",
+      "target_count": 2,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-06-05",
+      "target_count": 3,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-06-06",
+      "target_count": 4,
+      "user_count": 3
+    },
+    {
+      "event_day": "2026-06-07",
+      "target_count": 2,
+      "user_count": 2
+    },
+    {
+      "event_day": "2026-06-08",
+      "target_count": 3,
+      "user_count": 3
+    },
+    {
+      "event_day": "2026-06-09",
+      "target_count": 6,
+      "user_count": 5
+    },
+    {
+      "event_day": "2026-06-10",
+      "target_count": 3,
+      "user_count": 3
+    }
+  ],
+  "expected_archive_sha256": "c0941a628f6fe0732c8a23ce3bd7ee64860214ad47284144862277dde2015990",
+  "file_hashes": {
+    "BU_BLOCK1_SUCCESS.json": "d65e9c94f653dcac6943586a69c85d9cfd5cb84bbf7bbc2cd7c7d8e6c96473d3",
+    "bu0_input_freeze_manifest.json": "7cb268c49c07449dacd3b3d2156cf2f560e5c95e9efe67c804845cb7667be70e",
+    "bu0_input_freeze_registry.csv": "b07fe3717d1590c3794b661d1371a53da4f3f44b4ed410bed93bb98ccb5ef679",
+    "bu0_ranking_lineage_bridge_audit.json": "95d6148ab2b5e3437dbd5c442b506f8c2fda65632d81f4b2a73b70eb83e8d514",
+    "bu0_registry_role_metadata_binding_audit.json": "1704a45085dca0fcf2190c28934617e99016e0ace9830bba42a50af585d105aa",
+    "bu0_role_identity_event_day_binding_audit.json": "dde1dc96f3cf013c88a76dfdfa7720af12466456e3b9be0a4840516d714235ac",
+    "bu0_semantic_parser_audit.csv": "1d4895eb92896137e7b8128556888a8a8a4bfb4112a876d53cf17a4380e724f0",
+    "bu1_confirmatory_capacity_performance.csv": "0632ab90a2f2bb14f5561456655ccb4603842474994ba643aa0b240bc483f900",
+    "bu1_confirmatory_event_day_metric_components.csv.gz": "aecf050b4ec2939e498f928f6afb2f36bf0817487c4aec89b9ae477495110f8e",
+    "bu1_confirmatory_method_metrics.csv": "6fb81c271238331d4fb88fc64c75e17915070153878726257129deb72495ae2a",
+    "bu1_confirmatory_stratified_metrics.csv": "d80ddb1f8c09b9f22be5a39780008d93258f23780394ccbb5dffc6922525527e",
+    "bu1_primary_descriptive_comparison.csv": "b84b0ef8e8d0bf0bd52b617557b4cd5e417862d3ffa991b7588a90b774b9704a",
+    "bu2_block1_validation_summary.csv": "7ce2ae8f80e718d51fbcc30c6ed2765f1aa740746c098ae8ed77eaa855c9d10a",
+    "bu2_confirmatory_control_rank_evidence.csv.gz": "c125ac80c2eedefd2cbe409d16a06311e94d969fde1d61c4bbbb5f40b7a9b6e1",
+    "bu2_confirmatory_target_rank_evidence.csv.gz": "f479b685a41ea6ed1631b41dd6d05fe769dcda3caec2eb89c10eb70b4f251177",
+    "bu2_control_evidence_summary.csv": "ab0a8afdc51199dbbb37c2bb1d7e92ad1704b136956698d1ed442ef724c7b254",
+    "bu2_target_evidence_summary.csv": "e46727d514cd2b08b5c72097103c99e41ce45f531bdc02adaa2bb875b95ee70f",
+    "bu_block1_checksums.sha256": "553a30d48c96cce01e71b5fada3839706c58a2b320dc1a78ed20fedd3bfaffbb",
+    "bu_block1_execution_report.json": "12fb077170b8118041fc640836d7b9b0ab6224388f497d61a9288be0cf7502a8",
+    "bu_block1_execution_report.txt": "ccca975923eda5a3758925fd653c84c27b76743dcc03ce62daa18cfcb3e0671b",
+    "bu_block1_freeze_certificate.json": "e8d4175a1c0ee2ac6b1038a675f273861398fef29f52ded47959566fa7802af1",
+    "bu_block1_manifest.json": "4582519ee0cb88ff48324d780067617acc0e272aa4229178c7a072167789fc55"
+  },
+  "regular_file_count": 22,
+  "review_name": "P-MVARS BU Block 1 uploaded result archive forensic review",
+  "review_status": "PASS",
+  "review_version": "1.0.0",
+  "safe_archive_structure": true,
+  "scientific_boundaries": {
+    "global_superiority_claim": false,
+    "matched_control_inclusion_is_fpr": false,
+    "post_confirmatory_tuning_authorized": false,
+    "verified_fraud_labels_used": false,
+    "verified_legitimate_labels_used": false,
+    "winner_selected": false
+  },
+  "success_contract": {
+    "bootstrap_computed": false,
+    "capacity_rows": 24,
+    "certificate_sha256": "e8d4175a1c0ee2ac6b1038a675f273861398fef29f52ded47959566fa7802af1",
+    "checksums_sha256": "553a30d48c96cce01e71b5fada3839706c58a2b320dc1a78ed20fedd3bfaffbb",
+    "confirmatory_seed": 41003,
+    "control_evidence_rows": 120,
+    "execution_id": "BTEXEC_02c28b084672c6cae0df29e1",
+    "holm_adjustment_computed": false,
+    "manifest_sha256": "4582519ee0cb88ff48324d780067617acc0e272aa4229178c7a072167789fc55",
+    "matched_control_interpreted_as_fpr": false,
+    "method_metric_rows": 6,
+    "network_attempt_count": 0,
+    "p_values_computed": false,
+    "phase": "Phase 1D-7C4BU-BLOCK1-v1.4",
+    "ranking_rows": 134478,
+    "replicate_id": "TB_CONFIRM_41003",
+    "scientific_metrics_computed": true,
+    "score_rows": 134478,
+    "source_bt_archive_sha256": "5e9d151a89ef3244b631b60149fef1e5871fd507cb4ebafcbcb042c4ab539a6a",
+    "status": "SUCCESS",
+    "steps_completed": [
+      "BU-0",
+      "BU-1",
+      "BU-2"
+    ],
+    "target_evidence_rows": 240,
+    "winner_selected": false
+  },
+  "uploaded_archive": "/mnt/data/phase1d7c4bu_block1_registered_metrics_result_20260730T004543.tar.gz"
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use P-MVARS in your research, please cite this software and the associated paper."
+
+title: "P-MVARS: Personalized Multi-View Anomaly Review Scoring"
+
+type: software
+
+authors:
+  - family-names: "Falaki"
+    given-names: "Nima"
+
+version: "1.0.0"
+
+date-released: "2026-08-09"
+
+keywords:
+  - anomaly detection
+  - financial transactions
+  - behavioral anomaly detection
+  - explainable artificial intelligence
+  - personalized anomaly detection
+  - machine learning
+  - capacity-aware ranking
+
+license: MIT

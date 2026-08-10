@@ -1,0 +1,237 @@
+{
+  "artifact_hashes": {
+    "433_458_s01_bu_block2_confirmatory_inference_freeze_v1_0.py": "a0a6e4843b806199568e9e461d981e0e29ad957c2b5e17daeb1b1d203c497517",
+    "README_PHASE1D7C4BU_BLOCK2_CONFIRMATORY_INFERENCE_FREEZE_V1_0_FA.txt": "af141acbc7d26eea4207165c1c89be00d9c4c772b2d01fbe3752272b94c8f518",
+    "phase1d7c4bu_block1_uploaded_archive_review_v1_0.json": "01984f5eb0daabbb4f68893c7f0500a581560aeeccc5aa65007dbb74b4edeaaf",
+    "phase1d7c4bu_block2_frozen_protocol_snapshot_v1_0.json": "a09700b723f85f8cbe667335ad17b22993c56f25e64e8c9d28dc2cf4b8d593ed",
+    "run_phase1d7c4bu_block2_confirmatory_inference_freeze_v1_0.sh": "6cd291eb73e07a947daa7bc91fe1ec2dc4869c36ca5d831cdfd8346b000ad48c"
+  },
+  "build_audit_name": "P-MVARS BU Block 2 Confirmatory Inference Freeze Build Audit",
+  "build_audit_version": "1.0.0",
+  "build_status": "PASS",
+  "checks": [
+    {
+      "check_name": "uploaded_archive_sha256_exact",
+      "check_order": 1,
+      "passed": true
+    },
+    {
+      "check_name": "uploaded_archive_safe_structure",
+      "check_order": 2,
+      "passed": true
+    },
+    {
+      "check_name": "uploaded_archive_internal_checksums_20_pass",
+      "check_order": 3,
+      "passed": true
+    },
+    {
+      "check_name": "block1_success_contract_validated",
+      "check_order": 4,
+      "passed": true
+    },
+    {
+      "check_name": "block2_bootstrap_authorized",
+      "check_order": 5,
+      "passed": true
+    },
+    {
+      "check_name": "block2_holm_authorized",
+      "check_order": 6,
+      "passed": true
+    },
+    {
+      "check_name": "controller_ast_parse_pass",
+      "check_order": 7,
+      "passed": true
+    },
+    {
+      "check_name": "controller_python_compile_pass",
+      "check_order": 8,
+      "passed": true
+    },
+    {
+      "check_name": "runner_bash_syntax_pass",
+      "check_order": 9,
+      "passed": true
+    },
+    {
+      "check_name": "bundled_protocol_snapshot_parity_pass",
+      "check_order": 10,
+      "passed": true
+    },
+    {
+      "check_name": "synthetic_self_test_pass",
+      "check_order": 11,
+      "passed": true
+    },
+    {
+      "check_name": "real_read_only_preflight_pass",
+      "check_order": 12,
+      "passed": true
+    },
+    {
+      "check_name": "sandbox_bu3_pass",
+      "check_order": 13,
+      "passed": true
+    },
+    {
+      "check_name": "sandbox_bu4_pass",
+      "check_order": 14,
+      "passed": true
+    },
+    {
+      "check_name": "sandbox_bu5_pass",
+      "check_order": 15,
+      "passed": true
+    },
+    {
+      "check_name": "sandbox_output_verification_pass",
+      "check_order": 16,
+      "passed": true
+    },
+    {
+      "check_name": "sandbox_validation_35_of_35_pass",
+      "check_order": 17,
+      "passed": true
+    },
+    {
+      "check_name": "method_interval_rows_18",
+      "check_order": 18,
+      "passed": true
+    },
+    {
+      "check_name": "paired_contrast_rows_15",
+      "check_order": 19,
+      "passed": true
+    },
+    {
+      "check_name": "event_day_bootstrap_replicates_2000",
+      "check_order": 20,
+      "passed": true
+    },
+    {
+      "check_name": "plus_one_p_values_all_finite",
+      "check_order": 21,
+      "passed": true
+    },
+    {
+      "check_name": "holm_adjustment_all_finite",
+      "check_order": 22,
+      "passed": true
+    },
+    {
+      "check_name": "sensitivity_design_rows_2",
+      "check_order": 23,
+      "passed": true
+    },
+    {
+      "check_name": "network_attempts_zero",
+      "check_order": 24,
+      "passed": true
+    },
+    {
+      "check_name": "post_confirmatory_tuning_absent",
+      "check_order": 25,
+      "passed": true
+    },
+    {
+      "check_name": "winner_selection_absent",
+      "check_order": 26,
+      "passed": true
+    },
+    {
+      "check_name": "global_superiority_claim_absent",
+      "check_order": 27,
+      "passed": true
+    }
+  ],
+  "frozen_contract": {
+    "alpha": 0.05,
+    "bootstrap_replicates": 2000,
+    "bootstrap_unit": "PAIRED_EVENT_DAY_BLOCK",
+    "day_seed": 20260730,
+    "holm_family_size": 15,
+    "plus_one_two_sided_p": true,
+    "primary_comparator": "TB04",
+    "primary_k": 5,
+    "primary_metric": "recall_at_5",
+    "primary_reference": "TB00",
+    "source_cluster_seed": 20260731,
+    "witness_cluster_seed": 20260801
+  },
+  "next_stage_after_server_pass": "BV_FINAL_PAPER_TABLES_FIGURES_AND_MANUSCRIPT_FREEZE",
+  "sandbox_execution": {
+    "BU-3": "PASS",
+    "BU-4": "PASS",
+    "BU-5": "PASS",
+    "environment_note": "Executed against the exact uploaded BU Block 1 archive in an isolated temporary root; this is not the user server run.",
+    "holm": {
+      "significant_opposite_direction": 1,
+      "significant_registered_direction": 0,
+      "significant_total": 1
+    },
+    "method_interval_rows": 18,
+    "paired_contrast_rows": 15,
+    "preflight": "PASS",
+    "primary_result": {
+      "ci_lower_95": -0.3571428571428571,
+      "ci_upper_95": 0.1052631578947368,
+      "decision": "PRIMARY_CONFIRMATORY_HYPOTHESIS_NOT_SUPPORTED",
+      "difference_estimate": -0.125,
+      "plus_one_two_sided_p": 0.3238380809595202
+    },
+    "self_test": "PASS",
+    "sensitivity_designs": [
+      {
+        "bootstrap_replicates": 2000,
+        "cluster_column": "source_comparison_item_id",
+        "cluster_count": 40,
+        "cluster_seed": 20260731,
+        "exact_final_controlled_pair_id_available": false,
+        "maximum_cluster_size": 1,
+        "minimum_cluster_size": 1,
+        "phase": "Phase 1D-7C4BU-BLOCK2-v1.0",
+        "primary_inference_affected": false,
+        "proxy_interpretation": "SOURCE_ITEM_LINEAGE",
+        "sensitivity_design": "SOURCE_COMPARISON_ITEM_CLUSTER",
+        "singleton_cluster_count": 40,
+        "singleton_cluster_fraction": 1,
+        "supportive_not_primary": true
+      },
+      {
+        "bootstrap_replicates": 2000,
+        "cluster_column": "source_witness_pool_id",
+        "cluster_count": 40,
+        "cluster_seed": 20260801,
+        "exact_final_controlled_pair_id_available": false,
+        "maximum_cluster_size": 1,
+        "minimum_cluster_size": 1,
+        "phase": "Phase 1D-7C4BU-BLOCK2-v1.0",
+        "primary_inference_affected": false,
+        "proxy_interpretation": "SOURCE_WITNESS_POOL_LINEAGE_PROXY_NOT_FINAL_CONTROLLED_PAIR_ID",
+        "sensitivity_design": "SOURCE_WITNESS_POOL_CLUSTER_PROXY",
+        "singleton_cluster_count": 40,
+        "singleton_cluster_fraction": 1,
+        "supportive_not_primary": true
+      }
+    ],
+    "validation_checks": 35,
+    "validation_passed": 35,
+    "verify": "PASS"
+  },
+  "scientific_boundaries": {
+    "global_superiority_claim": false,
+    "matched_controls_interpreted_as_fpr": false,
+    "post_confirmatory_tuning": false,
+    "verified_fraud_labels_used": false,
+    "verified_legitimate_labels_used": false,
+    "winner_selected": false
+  },
+  "server_execution_status": "NOT_EXECUTED_IN_BUILD_ENVIRONMENT",
+  "source_archive": {
+    "full_forensic_review": "phase1d7c4bu_block1_uploaded_archive_review_v1_0.json",
+    "name": "phase1d7c4bu_block1_registered_metrics_result_20260730T004543.tar.gz",
+    "sha256": "c0941a628f6fe0732c8a23ce3bd7ee64860214ad47284144862277dde2015990"
+  }
+}
